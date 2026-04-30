@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    <!-- Quick Sort Nodes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M60,15m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path android:fillColor="#B39DDB" android:pathData="M45,35m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path android:fillColor="#B39DDB" android:pathData="M30,55m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path android:fillColor="#B39DDB" android:pathData="M65,45m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+
+    <!-- Pivot (Golden) -->
+    <path android:fillColor="#FFD54F" android:pathData="M60,15m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+
+    <!-- Connections -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:pathData="M60,15 L45,35 M45,35 L30,55 M60,15 L65,45"/>
+
+    <!-- Vertical Bar -->
+    <path android:fillColor="#B39DDB" android:alpha="0.4" android:pathData="M65,45 L65,70 L73,70 L73,45 Z"/>
+</vector>

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    <!-- Insertion Sort Chart (Similar to Selection but different bars) -->
+    <path android:fillColor="#FBBF24" android:alpha="0.4" android:pathData="M15,65h8V45h-8zM28,65h8V55h-8z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M41,65h8V30h-8zM54,65h8V40h-8zM67,65h8V20h-8z"/>
+    <!-- Yellow Arrow -->
+    <path android:fillColor="#FFD54F" android:pathData="M20,40c15,-5 35,-15 50,-25l-8,0l10,-5l-2,12l0,-8z"/>
+</vector>
